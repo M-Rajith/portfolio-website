@@ -2,8 +2,8 @@ export const config = {
     developer: {
         name: "Rajith",
         fullName: "Rajith Madana",
-        title: "AI & Full-Stack Engineer",
-        description: "AI & Full-Stack Engineer building agentic systems, backend services, and modern web applications. Passionate about AI agents, machine learning, and human-in-the-loop automation."
+        title: "Software Engineer | Backend, Full-Stack & AI",
+        description: "Software engineer focused on reliable backend services, full-stack applications, and applied AI. Open-source contributor with merged pull requests in testing, privacy, and observability."
     },
     social: {
         github: "M-Rajith",
@@ -12,22 +12,33 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "I'm Madana Sai Siva Rajith, a Computer Science undergrad at Dhanalakshmi Srinivasan University, Trichy, building toward a career in AI and full-stack engineering. I work on agentic AI systems using Google ADK and Gemini, backend services with Spring Boot, FastAPI, and Node.js, and machine learning pipelines for problems like fraud detection. I contributed to the hushh-labs/hushh-research consent-protocol backend, and I enjoy building systems that combine automation with human-in-the-loop control. Currently exploring event-driven AI agents, financial-data pipelines, and multilingual voice agent interfaces."
+        description: "I'm Madana Sai Siva Rajith, a Computer Science undergraduate at Dhanalakshmi Srinivasan University. I build Python and Java backend services, React and TypeScript applications, and AI agents. My merged open-source work in DevTrack and Hushh Research spans regression testing, privacy-safe logging, and cache observability. I care about clean APIs, secure code, automated tests, and building software that solves real problems."
     },
     experiences: [
         {
-            position: "Open Source Contributor \u2014 Consent Protocol",
-            company: "hushh-labs/hushh-research",
-            period: "Apr 2026 (45 days)",
+            position: "Open Source Contributor",
+            company: "DevTrack",
+            period: "Dec 2026",
             location: "Remote",
-            description: "Contributing to the consent-protocol Python backend, working across open pull requests and collaborating with the core team on consent-based APIs and Agent-to-Agent (A2A) systems.",
+            description: "Authored merged PR #4815, adding a regression test that detects keyboard-shortcuts modal clipping when its portal is removed. The maintainer approved the test and closed issue #2334.",
             responsibilities: [
-                "Building and reviewing pull requests targeting the consent-protocol backend",
-                "Working with Agent-to-Agent (A2A) systems and consent-based APIs",
-                "Contributed to the Hushh Tech website codebase (SEO metadata, canonical configuration)",
-                "Preparing to build multilingual (English/Arabic) support for the voice agent service"
+                "Added focused regression coverage for portal rendering and dashboard stacking contexts",
+                "Verified the 10-test ShortcutsModal suite and ran TypeScript, lint, and repository-wide tests"
             ],
-            technologies: ["Python", "REST APIs", "A2A Systems", "Git", "GitHub"]
+            technologies: ["React", "TypeScript", "Vitest", "Testing Library", "GitHub"]
+        },
+        {
+            position: "Open Source Contributor — Consent Protocol & UI",
+            company: "hushh-labs/hushh-research",
+            period: "2026",
+            location: "Remote",
+            description: "Contributed merged Python and frontend pull requests covering privacy-safe log redaction, metadata-only cache instrumentation, and UI component regression tests.",
+            responsibilities: [
+                "Added metadata-only cache outcome instrumentation and regression tests (PR #1615)",
+                "Applied sensitive identifier redaction to four location-service logging paths (PR #2145)",
+                "Added UI contract coverage for accessibility, data attributes, and component behavior"
+            ],
+            technologies: ["Python", "Pytest", "React", "TypeScript", "Privacy", "Observability", "Git"]
         },
         {
             position: "Software Engineering Job Simulation",
@@ -84,6 +95,35 @@ export const config = {
     ],
     projects: [
         {
+            id: 6,
+            title: "Pehla Kadam — Job Feed",
+            category: "Backend & Frontend",
+            technologies: "Python, FastAPI, Pytest, HTTPX, JavaScript, Vercel",
+            image: "",
+            description: "BEEP engineering hiring project: job search and filtering across 325 fictional listings, deduplication, validated REST API responses, and a mobile-first frontend. Repository reports 32 passing tests.",
+            link: "https://github.com/M-Rajith/beep-job-feed-backend",
+            demo: "https://beep-job-feed-backend-xi.vercel.app/"
+        },
+        {
+            id: 7,
+            title: "PeopleOS — Workforce Dashboard",
+            category: "Full-Stack",
+            technologies: "Java 17, Spring Boot, React, MySQL, JPA, H2",
+            image: "/images/peopleos.png",
+            description: "Employee directory, leave approvals, workforce analytics, payroll, and search with server-side pagination, backed by a Spring Boot modular API and MySQL.",
+            link: "https://github.com/M-Rajith/Employee-Management-Dashboard",
+            demo: "https://frontend-aycvg6if8-rajith5.vercel.app/"
+        },
+        {
+            id: 8,
+            title: "Digital Heroes",
+            category: "Full-Stack",
+            technologies: "TypeScript, Next.js, NestJS, Prisma, PostgreSQL, Jest",
+            image: "",
+            description: "A subscription-based golf performance and charity platform with role-based access, a modular REST API, transactional monthly draw logic, and automated unit tests.",
+            link: "https://github.com/M-Rajith/digital-heroes"
+        },
+        {
             id: 1,
             title: "Ambient Expense Approval Agent",
             category: "AI Agents",
@@ -99,7 +139,7 @@ export const config = {
             technologies: "FastAPI, React, Plaid, PostgreSQL, Docker",
             image: "/images/finance-controller.png",
             description: "An AI-assisted finance controller for reconciliation, forecasting, and tax-matching, with Plaid account ingestion and deterministic logic verified by 100+ passing tests on synthetic and sandbox data.",
-            link: "https://github.com/M-Rajith/ai-finance-controller"
+            link: "https://github.com/M-Rajith/ai-finance-controller-v2"
         },
         {
             id: 3,
@@ -107,8 +147,8 @@ export const config = {
             category: "AI / ML",
             technologies: "Python, TensorFlow, Keras, LSTM, Scikit-learn",
             image: "/images/fraud-detection.png",
-            description: "A hybrid fraud-detection pipeline combining LSTM sequence modeling with Isolation Forest anomaly detection to flag suspicious transactions.",
-            link: ""
+            description: "A hybrid BiLSTM and Isolation Forest fraud-detection pipeline evaluated on the Sparkov transaction dataset; the repository documents ROC-AUC, recall and F1 results.",
+            link: "https://github.com/M-Rajith/credit-fraud-detection"
         },
         {
             id: 4,
@@ -116,8 +156,8 @@ export const config = {
             category: "Open Source",
             technologies: "Python, REST APIs, A2A Systems",
             image: "/images/consent-protocol.png",
-            description: "A 45-day open-source contribution (starting April 2026) to the consent-protocol Python backend in hushh-labs/hushh-research, working with Agent-to-Agent (A2A) systems and consent-based APIs.",
-            link: "https://github.com/hushh-labs/hushh-research"
+            description: "Open-source contributions in Python privacy-safe logging, cache observability, and frontend component regression tests, with merged upstream pull requests.",
+            link: "https://github.com/hushh-labs/hushh-research/pulls?q=is%3Apr+author%3AM-Rajith+is%3Amerged"
         },
         {
             id: 5,
@@ -126,7 +166,7 @@ export const config = {
             technologies: "Java, SQL",
             image: "/images/ecms.png",
             description: "A Java web application built to manage exam workflows end-to-end, developed as part of an ERP Software Design Event.",
-            link: ""
+            link: "https://github.com/M-Rajith/ecms"
         }
     ],
     contact: {
@@ -142,10 +182,10 @@ export const config = {
             tools: ["Python", "Google ADK 2.0", "Gemini LLM", "TensorFlow", "Keras", "Scikit-learn", "Pandas", "AI Agents", "Human-in-the-loop"]
         },
         design: {
-            title: "FULL-STACK",
-            description: "Backend services & modern web applications",
-            details: "Building backend services and full-stack applications using Java, Spring Boot, FastAPI, and Node.js. Working with REST APIs, Kafka, and databases including MongoDB, SQL, and H2.",
-            tools: ["Java", "Spring Boot", "FastAPI", "Node.js", "REST APIs", "Kafka", "JPA", "MongoDB", "SQL", "React", "Git"]
+            title: "SOFTWARE ENGINEERING",
+            description: "Reliable APIs & full-stack applications",
+            details: "I build backend APIs and web applications with Java, Python, TypeScript and React, backed by relational databases. I test edge cases, review changes, and collaborate via GitHub.",
+            tools: ["Java", "Spring Boot", "FastAPI", "TypeScript", "React", "PostgreSQL", "REST APIs", "Kafka", "Git", "Pytest", "Vitest", "CI"]
         }
     }
 };

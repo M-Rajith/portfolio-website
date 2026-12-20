@@ -1,0 +1,28 @@
+.oss-section {
+  position: relative;
+  background: var(--backgroundColor);
+  padding: clamp(64px, 9vw, 140px) 0;
+  scroll-margin-top: 90px;
+  color: #eae5ec;
+}
+.oss-inner { width: min(1120px, calc(100% - 40px)); margin: auto; }
+.oss-inner h2 { margin: 0; font-size: clamp(32px, 5vw, 64px); font-weight: 500; line-height: 1.1; }
+.oss-inner h2 span, .oss-repo, .oss-skills { color: var(--accentColor); }
+.oss-intro { color: #c1b9c8; font-size: 17px; margin: 18px 0 32px; }
+.oss-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid #39323e; padding: 22px 0; margin-bottom: 30px; gap: 18px; }
+.oss-summary div { display: flex; flex-direction: column; }
+.oss-summary strong { font-size: clamp(28px, 4vw, 48px); color: var(--accentColor); font-weight: 500; line-height: 1.2; }
+.oss-summary span { color: #cbc3d0; font-size: 13px; margin-top: 7px; }
+.oss-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.oss-card { min-width: 0; display: flex; flex-direction: column; background: #151019; border: 1px solid #39323e; border-radius: 12px; padding: clamp(18px, 2.5vw, 28px); }
+.oss-card h3 { font-size: 22px; line-height: 1.25; font-weight: 500; margin: 8px 0 16px; }
+.oss-card p { font-size: 14px; line-height: 1.65; color: #d2cad6; margin: 0 0 16px; }
+.oss-card .oss-repo, .oss-card .oss-skills { color: var(--accentColor); font-size: 13px; margin-bottom: 4px; }
+.oss-card .oss-skills { margin-top: auto; padding: 16px 0 12px; }
+.oss-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.oss-links a, .oss-all { font-size: 14px; color: var(--accentColor); text-decoration: underline; text-underline-offset: 3px; }
+.oss-links a:focus-visible, .oss-all:focus-visible { outline: 2px solid var(--accentColor); outline-offset: 4px; }
+.oss-all { display: inline-block; margin-top: 28px; }
+.oss-date { color: #a9a0b0; font-size: 12px; margin-top: 10px; }
+@media (max-width: 800px) { .oss-grid { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .oss-summary { gap: 10px; } .oss-summary span { font-size: 12px; } }

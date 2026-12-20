@@ -23,14 +23,14 @@ const Work = () => {
         .getBoundingClientRect().left;
       const rect = box[0].getBoundingClientRect();
       const parentWidth = box[0].parentElement!.getBoundingClientRect().width;
-      let padding: number =
+      const padding: number =
         parseInt(window.getComputedStyle(box[0]).padding) / 2;
       translateX = rect.width * box.length - (rectLeft + parentWidth) + padding;
     }
 
     setTranslateX();
 
-    let timeline = gsap.timeline({
+    const timeline = gsap.timeline({
       scrollTrigger: {
         trigger: ".work-section",
         start: "top top",
@@ -82,7 +82,7 @@ const Work = () => {
                 {project.link && (
                   project.link.startsWith("/") ? (
                     <Link to={project.link} className="work-link-text" data-cursor="disable">
-                      View Project <MdArrowOutward />
+                      View Code <MdArrowOutward />
                     </Link>
                   ) : (
                     <a
@@ -92,9 +92,12 @@ const Work = () => {
                       className="work-link-text"
                       data-cursor="disable"
                     >
-                      View Project <MdArrowOutward />
+                      View Code <MdArrowOutward />
                     </a>
                   )
+                )}
+                {project.demo && (
+                  <div><a href={project.demo} target="_blank" rel="noopener noreferrer" className="work-link-text" data-cursor="disable">Live demo <MdArrowOutward /></a></div>
                 )}
               </div>
             </div>

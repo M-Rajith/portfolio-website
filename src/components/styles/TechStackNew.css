@@ -239,3 +239,10 @@
     margin-top: 3px;
   }
 }
+
+.techstack-item .techstack-letter { font-size: 14px; font-weight: 700; color: var(--accentColor); }
+.techstack-item span { white-space: normal; overflow: visible; line-height: 1.1; max-width: 100%; font-size: 10px; }
+@media (max-width: 600px) {
+  .techstack-item { width: 58px; height: 62px; }
+  .techstack-item span { font-size: 9px; }
+}
