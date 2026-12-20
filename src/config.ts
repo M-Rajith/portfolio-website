@@ -179,13 +179,13 @@ export const config = {
             title: "AI & AGENTS",
             description: "Building agentic AI systems & ML pipelines",
             details: "Building AI agents and machine learning pipelines using Python, Google ADK 2.0, and Gemini LLM. Working with decision-routing logic, human-in-the-loop control, and hybrid models like LSTM + Isolation Forest for fraud detection.",
-            tools: ["Python", "Google ADK 2.0", "Gemini LLM", "TensorFlow", "Keras", "Scikit-learn", "Pandas", "AI Agents", "Human-in-the-loop"]
+            tools: ["Python", "Google ADK", "Gemini", "Scikit-learn"]
         },
         design: {
             title: "SOFTWARE ENGINEERING",
             description: "Reliable APIs & full-stack applications",
             details: "I build backend APIs and web applications with Java, Python, TypeScript and React, backed by relational databases. I test edge cases, review changes, and collaborate via GitHub.",
-            tools: ["Java", "Spring Boot", "FastAPI", "TypeScript", "React", "PostgreSQL", "REST APIs", "Kafka", "Git", "Pytest", "Vitest", "CI"]
+            tools: ["Java", "Spring Boot", "FastAPI", "TypeScript", "React", "SQL"]
         }
     }
 };
